@@ -7,7 +7,7 @@
 <p align="center">   <a href="https://www.linkedin.com/in/mohammad-heydari-rad/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" alt="LinkedIn" />   </a>   <a href="https://github.com/mohammadrad81">     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github" alt="GitHub" />   </a>   <a href="https://orcid.org/0009-0006-5320-2812">     <img src="https://img.shields.io/badge/ORCID-0009--0006--5320--2812-green?style=flat&logo=orcid" alt="ORCID" />   </a>   <a href="mailto:Mohammad.Heydari-Rad@warwick.ac.uk">     <img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail" alt="Email" />   </a> </p>
 👨‍🔬 About Me
 
-I'm a Computer Science MPhil/PhD researcher at the University of Warwick, supported by the Feuer International Scholarship in Trustworthy Artificial Intelligence.
+I'm a Computer Science MPhil/PhD research student at the University of Warwick, supported by the Feuer International Scholarship in Trustworthy Artificial Intelligence.
 
 My research interests are Trustworthy AI and Machine Unlearning for generative models.
 
