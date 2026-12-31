@@ -16,22 +16,22 @@ Previously, I received my BSc in Computer Engineering from Amirkabir University 
 📚 Selected Publications
 
 Symphony of Bias: Exploring Gender Associations with Musical Instruments in Multimodal LLMs
-EACL 2027 Findings (Accepted)
 
-arXiv:2607.26355
+<a href="https://arxiv.org/abs/2607.26355"> EACL 2027 Findings (Accepted) </a>
 
 RFBES at SemEval-2024 Task 8: Investigating Syntactic and Semantic Features for Distinguishing AI-Generated and Human-Written Texts
-SemEval 2024 (ACL)
 
-ACL Anthology
+<a href="https://aclanthology.org/2024.semeval-1.69/"> SemEval 2024 </a>
 
 Diagnosing Multiple Sclerosis from Magnetic Resonance Imaging Images: Highlights from the Second Isfahan Artificial Intelligence Event 2024
-Journal of Medical Signals & Sensors, 2026
 
-DOI: 10.4103/jmss.jmss_43_25
+<a href="https://www.ovid.com/jnls/jmss/fulltext/10.4103/jmss.jmss_43_25~diagnosing-multiple-sclerosis-from-magnetic-resonance"> Journal of Medical Signals & Sensors, 2026
+ </a>
 
 Pars-Evol-Instruct: Instruction-Tuning Large Language Models on Complex Persian Instructions
+
 Submitted to Language Resources and Evaluation
+
 🏅 Honours & Awards
 Award	Achievement
 Feuer International Scholarship	University of Warwick
